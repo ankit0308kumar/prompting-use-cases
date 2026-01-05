@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-gray-100 font-sans;
+  }
+}
+
+.glass {
+  @apply bg-white/5 backdrop-blur-lg border border-white/10;
+}
+
+.neon-border {
+  @apply border border-primary/50 shadow-[0_0_15px_rgba(59,130,246,0.3)];
+}
+
+.neon-border-danger {
+  @apply border border-danger/50 shadow-[0_0_15px_rgba(239,68,68,0.3)];
+}
